@@ -1,0 +1,150 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name="robots" content="noindex"><link rel="icon" href="data:,"><meta name=viewport content="width=device-width, initial-scale=1"><title>明远 · 四川大学图书馆服务台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 "Microsoft YaHei",sans-serif;color:#183e39;background:linear-gradient(155deg,#e6f1ea,transparent 48%),#f8f8f2;min-height:100vh}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{padding:20px 5%;border-bottom:1px solid #183e391a}b{font-weight:600}header b{font-size:18px}svg{vertical-align:middle}main{max-width:940px;margin:auto;padding:5vh 24px 50px}.hero{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:10px 0 20px}.hero svg{width:34%}h1{font: bold clamp(28px,4vw,42px)/1.4 SimSun,serif;margin:8px 0}small,footer{color:#526e64;font-size:14px}button,a,textarea,input,select{font:inherit;color:inherit}button,a{cursor:pointer;text-decoration:none;background:transparent;border:0;padding:8px 12px;border-radius:10px}button:hover,a:hover{background:#e4eee7}button:focus-visible,a:focus-visible{outline:2px solid #c48536}.primary{background:#126052;color:white}.primary:hover{background:#094539}form,article,section{background:#fff;border-radius:20px;border:1px solid #dce6de;padding:22px}form{box-shadow:0 14px 38px #1e534414;border-color:#90b5a6}textarea{resize:vertical;width:100%;border:0;background:none;outline:none;min-height:80px;font-size:18px}form:focus-within{border-color:#146153}form button{padding:10px 20px}aside{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0 28px}aside button{display:flex;flex-direction:column;text-align:left;background:#ffffffca;border:1px solid #dde7df;border-radius:16px;padding:18px;line-height:1.75}aside b{margin:10px 0 5px}aside span{font-size:15px;color:#4c635e}.icon{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#e0f2e9;color:#126052}aside button:nth-child(2) .icon{background:#f9ecd9;color:#9a5c16}aside button:nth-child(3) .icon{background:#e8eaf9;color:#505a90}h3{font-size:16px;margin:28px 0 8px}footer{text-align:center;margin-top:25px}article{margin:14px 0;overflow-wrap:anywhere}article h2{font-size:21px;margin:0 0 12px}article button,article a, .light{background:#eef4f0;display:inline-block;margin:5px 5px 0 0}article p{margin:8px 0 14px}section{padding:14px;background:#f6f8f5;margin:12px 0;border-radius:12px}label{display:block;margin:10px 0;font-size:15px}input:not([type=checkbox]),select,article textarea{display:block;border:1px solid #cadbd4;background:white;border-radius:9px;padding:9px;width:100%;font-size:16px}input[type=checkbox]{accent-color:#136056}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.user{background:#dcefe6;border-radius:18px 18px 2px 18px;padding:12px 18px;margin:16px 0 12px auto;width:fit-content;max-width:90%;overflow-wrap:anywhere}.tag{font-size:13px;border-radius:20px;padding:4px 10px;background:#f7ebd1;color:#80591c}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}.busy .hero,.busy #eg{display:none}.busy{padding-top:8px}.busy form{margin-top:16px}.busy textarea{min-height:48px}body:has(.busy) #restart{display:inline}#restart{display:none}
+@media(max-width:650px){main{padding:22px 15px}header{padding:12px 14px}header b{font-size:16px}header button{padding:6px}header small,.hero svg{display:none}.hero{margin:14px 0 18px}aside,.grid{grid-template-columns:1fr}aside button{display:grid;grid-template-columns:40px 1fr;gap:3px 12px;padding:14px}aside b{margin:0}.icon{grid-row:span 2}article,form{padding:15px}form small{font-size:13px}form button{padding:9px 13px}aside{gap:10px}}
+article{border:none;background:#ffffffda;box-shadow:0 4px 20px #24564608}article h2{font-size:20px;margin:6px 0}article small{display:block}article button,article a{font-size:14px;margin-top:12px}summary{cursor:pointer;color:#216352;margin-top:9px}details pre{border-left:2px solid #98bbac;padding-left:15px;font-size:15px}.busy form{position:sticky;bottom:8px;padding:14px;z-index:2}.busy{max-width:850px}.busy #q{min-height:40px;height:44px}.user{white-space:pre-line}article p{white-space:pre-line}.ok{color:#147160;font-size:14px;font-weight:bold}header{background:#f8faf7} @media(max-width:600px){.busy form small{display:none}.busy form .row{justify-content:end}.busy #q{font-size:16px}.busy article{padding:16px}}</style>
+<header><b><svg width="34" height="34" viewBox="0 0 40 40" fill="#146052"><path d="M2 6Q10 5 18 13V35Q10 28 2 29ZM38 6Q30 5 22 13V35Q30 28 38 29Z"/><circle cx="20" cy="6" r="4" fill="#bf8231"/></svg> 明远 <small>　四川大学图书馆</small></b><nav><button id="restart" onclick="home()">新对话</button><button onclick="historyView()">我的事项 <b id="num"></b></button><span class=tag>模拟体验</span></nav></header>
+<main id="main"><div class=hero><div><small>四川大学图书馆　/　综合服务台</small><h1>今天，想在图书馆做什么？</h1>直接说想办什么。办好后，也可以随时改。</div>
+<svg viewBox="0 0 310 154" fill="none" stroke="#347161" stroke-width="1.6" stroke-linejoin="round"><circle cx="207" cy="55" r="41" fill="#f4d79e" stroke="none"/><path d="M5 140H306M22 135H289M50 130V84H253V130M47 84L74 64H232L258 84Z" fill="#e0ece1"/><path d="M116 130V60H192V130M102 60Q139 53 154 23Q169 53 206 60L192 68H116Z" fill="#faf8ed"/><path d="M139 130V99A15 15 0 0 1 169 99V130M154 85V130M120 75H189M124 79V130M184 79V130M154 23V13M48 91H116M192 91H254M16 130V109M276 130V92"/><path id="windows"/><g fill="#bcd8c6"><path d="M24 122C-8 119 12 68 26 77C37 60 55 122 24 122ZM279 116C242 114 266 41 281 60C302 48 312 119 279 116Z"/></g><path d="M26 134V98M281 134V80M50 43q7-5 14 1q4-9 12-8M85 25q6-2 9 2q3-6 9-6"/></svg></div>
+<div id="chat" aria-live="polite"></div>
+<form id="ask"><textarea id="q" rows="2" aria-label="输入需求" placeholder="比如，明天下午帮我找个靠窗、有电源的安静座位……" required maxlength=1800></textarea><div class=row><small>仅使用示例信息，请勿输入敏感资料</small><button class=primary>发送 ↑</button></div></form>
+<div id="eg"><h3>试试这样问</h3><aside id="examples"></aside></div>
+<footer>本地规则演示 · 馆藏、座位与委托记录均为模拟数据<br>结果仅保存在本浏览器，不会正式预约、提交或扣费。</footer></main>
+<script>
+const $=id=>document.getElementById(id), esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+$('windows').setAttribute('d',[59,78,97,201,220,239].map(x=>'M'+x+' 97h9v12h-9z M'+x+' 115h9v12h-9z').join(' '))
+const samples=[['找自习座位','明天下午在江安馆四层，帮我约个靠窗、有电源、温度适中的座位。','M4 4h12v10H4z M2 17h16M5 17v4m10-4v4M19 8h3v9h-3'],['按借阅量选书','近半年出版的人工智能图书中，借阅量最高的是哪本？帮我预约。','M12 6Q7 3 2 5v14q5-2 10 1q5-3 10-1V5q-5-2-10 1v14'],['办理科技查新','我要申报项目，沿用上次科技查新材料，帮我查缺补漏，申请加急，能用项目经费吗？','M13 3H4v18h9M9 7h5M8 11h3M20 15a4 4 0 1 1-8 0a4 4 0 1 1 8 0M19 18l4 4']]
+$('examples').innerHTML=samples.map(([t,s,d],i)=>'<button onclick="send(samples['+i+'][1])"><div class=icon><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="'+d+'"/></svg></div><b>'+t+' ↗</b><span>'+s+'</span></button>').join('')
+let tasks=[],seq=0,ctx={},last='',modes=[]
+try{tasks=JSON.parse(localStorage.mingyuanTasksV2||'[]')}catch{}
+function persist(){ $('num').textContent=tasks.filter(t=>!t.cancel).length||'';try{localStorage.mingyuanTasksV2=JSON.stringify(tasks)}catch{}}
+persist()
+function home(){$('main').className='';$('chat').innerHTML='';$('q').value='';ctx={};last='';modes=[];current={};focusKind='';$('q').placeholder='比如，明天下午帮我找个靠窗、有电源的安静座位……';scrollTo(0,0)}
+function downloadBtn(id){return '<button onclick="download('+id+')">下载记录</button>'}
+function download(id){let t=tasks.find(t=>t.id===id),a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['明远 · 本地草稿，未办理\n'+t.title+'\n'+t.when+'\n'+t.body],{type:'text/plain;charset=utf-8'}));a.download='明远-'+id+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function date(n=0){let d=new Date(Date.now()+n*86400000+28800000);return d.toISOString().slice(0,10)}
+const books=[['人工智能与未来教育','人工智能 教育',62,85],['生成式人工智能通识','人工智能',120,73],['机器学习入门','人工智能 机器学习',205,133],['深度学习与医学影像','人工智能 医学',48,56],['数据分析基础','数据科学',90,66],['图书馆与知识服务','图书馆学',46,51],['信息素养与学术写作','信息素养',31,48],['三体','科幻 刘慈欣',6500,202],['智能机器人设计','机器人 人工智能',42,38],['半导体材料导论','半导体 材料',53,44],['新能源技术','能源',70,57]]
+let current={},focusKind=''
+const number=s=>/^\d+$/.test(s)?+s:s==='两'?2:s.includes('十')?(s.startsWith('二')?20:10)+'零一二三四五六七八九'.indexOf(s.split('十')[1]):'零一二三四五六七八九'.indexOf(s)
+const hh=n=>String(n).padStart(2,'0'),at=m=>hh(Math.floor(m/60))+':'+hh(m%60)
+const site='https://chaxin.scu.edu.cn',link='<a href="'+site+'" target="_blank" rel="noopener">川大查新系统 ↗</a>'
+const negative=s=>/不用约|不要约|先不|不必|暂不|别约|只查|不用预|不要预|别预|不预约|不需要预|只想/.test(s)
+function when(s){
+ let m=s.match(/(\d{4})[-年](\d{1,2})[-月](\d{1,2})/);if(m)return m[1]+'-'+hh(m[2])+'-'+hh(m[3])
+ m=s.match(/(\d{1,2})月(\d{1,2})/);if(m){let v=date().slice(0,4)+'-'+hh(m[1])+'-'+hh(m[2]);return v<date()?(+v.slice(0,4)+1)+v.slice(4):v}
+ m=s.match(/(下)?(?:周|星期)([一二三四五六日天])/);if(m){let w=(new Date(date()).getUTCDay()+6)%7,d='一二三四五六日'.indexOf(m[2].replace('天','日'))-w;return date(d+(m[1]||d<0?7:0))}
+ return /大后天/.test(s)?date(3):/后天/.test(s)?date(2):/明天|明早|明晚|明日/.test(s)?date(1):/今天|今晚|今早|现在/.test(s)?date():''
+}
+function reply(label,title,text='',extra=''){
+ let el=document.createElement('article');el.innerHTML='<div class=ok>'+esc(label)+'</div><h2>'+esc(title)+'</h2>'+(text?'<p>'+esc(text)+'</p>':'')+extra;$('chat').append(el)
+}
+function details(title,body){return '<details><summary>'+title+'</summary><pre>'+esc(body)+'</pre></details>'}
+const handle=t=>'<span data-task="'+t.id+'">'+(t.cancel?'<small>已撤回</small>':'<button onclick="undo('+t.id+')">撤回</button>')+'</span>'
+function undo(id){
+ let t=tasks.find(x=>x.id===id);if(!t||t.cancel)return;t.cancel=true;persist()
+ for(let node of document.querySelectorAll('[data-task="'+id+'"]'))node.innerHTML='<small>已撤回</small>'
+ for(let k in current)if(current[k].id===id)delete current[k]
+ reply('本地记录','已撤回'+t.title,t.body.split('\n')[0]);bottom()
+}
+function record(kind,title,body,data,prev){
+ if(prev){let old=tasks.find(x=>x.id===prev);if(old){old.cancel=true;for(let el of document.querySelectorAll('[data-task="'+prev+'"]'))el.innerHTML='<small>已更新</small>'}}
+ let t={id:Date.now()*100+(seq++%100),kind,title,body,data,when:new Date().toLocaleString('zh-CN')};tasks.unshift(t);persist();current[kind]={...data,id:t.id};return t
+}
+function historyView(){
+ $('main').className='busy';reply('仅本浏览器','我的事项',tasks.length?'':'还没有办理记录。',tasks.map(t=>'<section><b>'+esc(t.title)+'</b><small>'+esc(t.when)+'</small><pre>'+esc(t.body)+'</pre>'+handle(t)+downloadBtn(t.id)+'<button onclick="removeTask('+t.id+',this)">删除记录</button></section>').join(''));bottom()
+}
+function removeTask(id,b){tasks=tasks.filter(t=>t.id!==id);persist();b.closest('section').remove();for(let k in current)if(current[k].id===id)delete current[k];for(let node of document.querySelectorAll('[data-task="'+id+'"]'))node.innerHTML='已删除'}
+function bottom(){$('q').placeholder='继续说，比如“改到后天上午”或“撤回上一项”';requestAnimationFrame(()=>window.scrollTo(0,document.body.scrollHeight))}
+function branch(s){return s.match(/江安|望江|华西/)?.[0]}
+function seat(s,old={}){
+ let p={campus:'江安',day:date(1),start:840,len:120,floor:0,temp:23,...old}
+ p.campus=branch(s)||p.campus;p.day=when(s)||p.day
+ let part=s.match(/上午|早上|今早|明早|中午|下午|晚上|今晚|明晚/ )?.[0],hours=[...s.matchAll(/([零一二两三四五六七八九十\d]{1,3})(?:[点时](半|\d{1,2}分?)?|[:：](\d\d)|(?=\s*[-至到]\s*\d{1,2}点))/g)]
+ let clock=(m,i)=>{let h=number(m[1]);if(h<12&&(/下午|晚|中午/.test(part)||i&&p.start>=720||!part&&h<=7))h+=12;return h*60+(m[2]==='半'?30:parseInt(m[2]||m[3]||0))}
+ if(hours.length)p.start=clock(hours[0],0);else if(part)p.start=/早|上午/.test(part)?540:/晚/.test(part)?1080:part==='中午'?720:840
+ if(hours.length>1)p.len=clock(hours[1],1)-p.start
+ let len=s.match(/([一二两三四五六七八九\d]+)个?小时/);if(len)p.len=60*number(len[1])
+ let f=s.match(/([一二三四五六七八九\d])(?:楼|层)/);if(f)p.floor=number(f[1]);if(/不限楼层|楼层不限|哪层都/.test(s))p.floor=0
+ let temperature=s.match(/(\d+)\s*(度|℃)/);if(temperature)p.temp=+temperature[1]
+ for(let [k,re] of [['window',/窗/],['power',/电源|插座|充电/],['quiet',/安静|静音/]])if(re.test(s))p[k]=!/不用|不必|不需要|不要|不限/.test(s.slice(Math.max(0,s.search(re)-5),s.search(re)))
+ if(p.day===date()&&!part&&!hours.length&&!old.id)p.start=Math.ceil((new Date(Date.now()+28800000).getUTCHours()*60+new Date().getUTCMinutes()+1)/30)*30
+ let bad=p.day<date()||!Number.isFinite(Date.parse(p.day))||new Date(p.day).toISOString().slice(0,10)!==p.day||p.start<0||p.len<=0||p.start+p.len>=1440||p.day===date()&&at(p.start)<=new Date(Date.now()+28800000).toISOString().slice(11,16)
+ const rows=[[4,'A406',23,1,1,1],[4,'A408',22,1,1,1],[4,'B412',24,0,1,1],[3,'C315',22,1,1,0],[2,'D201',25,1,0,1]]
+ let row=rows.find(x=>(!p.floor||p.floor===x[0])&&Math.abs(p.temp-x[2])<=2&&(!p.window||x[3])&&(!p.power||x[4])&&(!p.quiet||x[5])&&!tasks.some(t=>!t.cancel&&t.kind==='seat'&&t.id!==old.id&&t.data.day===p.day&&t.data.campus===p.campus&&t.data.code===x[1]&&t.data.start<p.start+p.len&&p.start<t.data.start+t.data.len))
+ if(bad||!row){current.seat={...p,pending:true};return reply('未改动已有预约',bad?'希望改到哪个未来时段？':'当前条件下没有匹配的示例座位。',bad?'可直接回复“明天上午九点”。':'可以换个楼层，或告诉我哪项条件可以放宽。')}
+ p.code=row[1];p.pending=false
+ let name=p.campus+'馆 '+row[0]+' 层 · '+row[1],info=p.day+'　'+at(p.start)+'–'+at(p.start+p.len)+'\n'+['靠窗','有电源','安静区'].filter((x,i)=>row[i+3]).concat(row[2]+'℃').join(' · ')
+ if(negative(s)||!(/预约|帮我约|约个|预订|留一个|订个|约一|安排|订一|就这|订座|约座|帮我订|约它|找个|帮我找/.test(s)||old.id||old.pending)||/有哪些|有没有|推荐|哪里有|有空位吗/.test(s)&&!/帮我约|预订|帮我预/.test(s)){current.seat={...p,id:null,preview:true};return reply('可选座位 · 未预约',name,info)}
+ let dup=tasks.find(t=>!t.cancel&&t.kind==='seat'&&t.data.day===p.day&&t.data.start<p.start+p.len&&p.start<t.data.start+t.data.len&&t.id!==old.id)
+ if(dup){current.seat={...dup.data,id:dup.id};return reply('已有重叠时段 · 未重复预约',dup.body.split('\n')[0],dup.body.split('\n')[1]+'\n如需替换，请直接说“改到……” 。',handle(dup))}
+ let t=record('seat','座位预约',name+'\n'+info,p,old.id)
+ reply(old.id?'已改约 · 模拟':'已预约 · 模拟',name,info,handle(t)+downloadBtn(t.id))
+}
+function book(s,old={}){
+ let p={months:0,campus:'江安',key:'',index:0,...old},key=s.match(/《([^》]+)》/)?.[1]||s.match(/人工智能|深度学习|机器学习|机器人|医学|信息素养|数据科学|三体|教育|图书馆学|半导体|能源|科幻|刘慈欣/)?.[0]||(/AI/i.test(s)?'人工智能':s.match(/关于([^，。的]{2,15})的/)?.[1])
+ if(!key&&!old.key){let topic=s.match(/(?:出版的|关于|有关)([一-龥a-zA-Z]{2,14}?)(?:相关|方面|类|主题|的图书|图书|书籍)/)?.[1];if(topic&&!/所有|全部|借阅/.test(topic))key=topic}if(key){p.key=key;p.index=0}
+ if(/半年|六个月|6个月/.test(s))p.months=6;else if(/一年/.test(s))p.months=12;else if(/不限时间|所有年份/.test(s))p.months=0
+ p.campus=branch(s)||p.campus
+ if(/第二|第2/.test(s))p.index=1;else if(/第三|第3/.test(s))p.index=2;else if(/换一本|下一本/.test(s))p.index++;else if(/第一|最高/.test(s))p.index=0
+ let d=new Date(date());d.setUTCDate(1);d.setUTCMonth(d.getUTCMonth()-p.months);d.setUTCDate(Math.min(+date().slice(-2),new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+1,0)).getUTCDate()))
+ let a=books.filter(x=>(!p.months||date(-x[2])>=d.toISOString().slice(0,10))&&(x[0]+x[1]).includes(p.key)).sort((a,b)=>b[3]-a[3]),b=a[p.index]
+ if(!b){current.book={...p,pending:true,index:0};return reply('没有新增预约','示例库没有符合条件的书目。','可以直接换一个主题或放宽出版时间。')}
+ let name='《'+b[0]+'》',info=date(-b[2])+' 出版，累计借阅 '+b[3]+' 次。'+(a.length>1?'在 '+a.length+' 本匹配图书中排名第 '+(p.index+1)+'。':''),more=details('查看筛选依据',(p.key||'全部主题')+' · '+(p.months?'近'+p.months+'个月出版':'出版时间不限')+' · 按累计借阅量排序\n'+a.map((x,i)=>(i+1)+'. 《'+x[0]+'》 '+x[3]+' 次').join('\n'))
+ p.pending=false;p.name=name
+ if(negative(s)||!(/预约|帮我约|借这|预订|订这|就这|帮我借|约它|约这/.test(s)||old.id)){current.book={...p,id:null,preview:true};return reply('查询结果 · 未预约',name,info,more)}
+ let dup=tasks.find(t=>!t.cancel&&t.kind==='book'&&t.data.name===name&&t.id!==old.id)
+ if(dup){current.book={...dup.data,id:dup.id};return reply('已在预约中 · 未重复办理',name,dup.body,handle(dup))}
+ let t=record('book','图书预约',name+'　'+p.campus+'馆取书\n'+info,p,old.id)
+ reply(old.id?'已改约 · 模拟':'已预约 · 模拟',name,info+'\n取书地点：'+p.campus+'馆。',more+handle(t)+downloadBtn(t.id))
+}
+function tech(s,old={}){
+ let p={purpose:'项目申报',project:'',point:'',deadline:'',range:'',...old}
+ if(/上次|之前|原来|沿用/.test(s)&&!p.project){p.project='基于多模态数据的肺结节辅助识别研究';p.base='融合胸部影像与临床文本，辅助识别肺结节。';p.words='肺结节 pulmonary nodule；多模态融合 multimodal fusion'}
+ p.project=s.match(/《(.+?)》|(?:项目名称|项目叫|题目是)[：: ]*([^，。；]+)/)?.slice(1).find(Boolean)||p.project
+ if(/国内外|中外/.test(s))p.range='国内外';else if(/国内/.test(s))p.range='国内'
+ if(/奖励|报奖/.test(s))p.purpose='奖励申报'
+ if(/加急|紧急|赶时间|时间紧/.test(s))p.urgent=!/不加急|不用加急/.test(s)
+ if(/经费/.test(s))p.fund=true
+ p.deadline=when(s)||p.deadline
+ if(!p.project&&old.pending&&!/《|项目名称/.test(s))p.project=s;else if(/查新点|创新点|新增|改进|创新在|区别是/.test(s))p.point=s.replace(/^.*?(?:查新点|创新点|创新在|区别是)[是为：: ]*/,'')
+ else if(old.pending&&!when(s)&&!/国内|经费|加急|上次|项目名称|《|查新|进度/.test(s))p.point=s
+ 
+ p.pending=!p.project||!p.point
+ let body=[p.project||'科技查新项目（待定）','目的：'+p.purpose,'查新范围：'+(p.range||'待核定'),'技术要点：'+(p.base||'待补充'),'关键词：'+(p.words||'待补充'),'本次查新点：'+(p.point||'待补充'),'期望日期：'+(p.deadline||'待商定'),'办理要求：'+(p.urgent?'申请加急':'常规')+(p.fund?'，请核定项目经费支付方式及费用。':''),'请核对相关文献、专利和申报通知的具体要求。','正式办理：'+site,'工学馆 028-85402225 · 医学馆 028-85503206'].join('\n')
+ let t=record('tech','科技查新委托草稿',body,p,old.id)
+ reply('草稿已'+(old.id?'更新':'保存')+' · 未提交',p.project?'《'+p.project+'》':'科技查新委托',[(p.base?'已带入上次示例的项目、技术要点和中英文关键词。':'' )+(p.urgent?'已注明加急。':'')+(p.fund?'已注明希望使用项目经费。':''),'费用、付款方式和交付时间需馆方确认。',!p.project?'这次要查新的项目叫什么？':!p.point?'这次要查证的技术创新点是什么？用一句话说就行。':'已写入本次查新点。可下载草稿后到川大查新系统正式委托。'].filter(Boolean).join('\n'),details('查看委托草稿与待补材料',body)+downloadBtn(t.id)+link)
+}
+function other(s){
+ let body='服务需求：'+s+'\n'+(when(s)?'希望办理日期：'+when(s)+'\n':'')+'请协助核实办理条件并反馈结果。'
+ let t=record('other','服务单',body,{})
+ reply('待自行转交','已整理成服务单','当前演示尚未接通这项业务，未向馆员发送。',details('查看服务单',body)+downloadBtn(t.id)+'<a href="https://lib.scu.edu.cn/" target="_blank" rel="noopener">前往馆网 ↗</a>')
+}
+function send(s){
+ s=s.trim();if(!s)return
+ $('main').className='busy';$('q').value=''
+ let el=document.createElement('div');el.className='user';el.textContent=s;$('chat').append(el)
+ let list=[]
+ if(/座位|位子|自习|靠窗|插座|电源|安静|温度|约座|找个座|约个座/.test(s))list.push('seat')
+ if(/查新|申报材料/.test(s))list.push('tech')
+ if(/借阅量|借阅率|找书|借书|图书(?!馆)|新书|借阅榜|三体|哪本|约书|本书|第二本|换一本|取书|出版/.test(s)||!list.includes('tech')&&/《.+?》/.test(s))list.push('book')
+ if(/^(我的事项|我的预约|查看进度|查进度|进度|查看预约|我约了什么)/.test(s))return historyView()
+ if(/撤回|取消|不要了|退订/.test(s)&&!/不要取消|不取消|怎么取消|如何取消|可以取消吗/.test(s)){
+ let set=tasks.filter(t=>!t.cancel&&(!list.length||list.includes(t.kind)))
+ if(!set.length)reply('我的事项','没有可撤回的记录。')
+ else if(set.length===1||/上一|刚才|最近/.test(s))return undo(set[0].id)
+ else reply('有多项记录','你想撤回哪一项？','',set.map(t=>'<section>'+esc(t.body.split('\n')[0])+handle(t)+'</section>').join(''))
+ return bottom()
+ }
+ let follow=/改|换|还是|就这|就它|帮我约|约它|第[一二三123]|下一本|不限|那就|再晚|提前|调整|不需要|放宽|加急|国内|创新点|新增|经费|那本|取书|就约|预约吧|^预约$/.test(s)||!!when(s)||/点|小时|楼|层/.test(s)
+ if(!list.length&&focusKind&&(follow||current[focusKind]?.pending)&&!/讲座|研讨间|打印|文献传递|欠款|到期/.test(s))list.push(focusKind)
+ for(let k of list){
+ let prev=current[k]||{},use=(!/另一个|再约|新项目/.test(s)&&(prev.pending||prev.preview&&follow||prev.id&&(/改|换|调整|第[二三2]|下一本|还是|取书/.test(s)||k==='tech'&&follow||!/(座位|自习|图书|书名|哪本|出版)/.test(s)&&follow)))
+ ;({seat,tech,book})[k](s,use?prev:{});focusKind=k
+ }
+ if(/欠款|在借|到期|我借了/.test(s))reply('模拟账户','在借 1 本 · 欠款 1.20 元','《机器学习》应于 '+date(3)+' 归还。欠款来自已还的《乡土中国》。')
+ else if(!list.length||/研讨间|讲座|复印|打印|文献传递|馆际互借/.test(s)){other(s);focusKind=''}
+ bottom()
+}
+$('ask').onsubmit=e=>{e.preventDefault();send($('q').value)}
+$('q').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();send(e.target.value)}}
+</script></html>
